@@ -1,6 +1,9 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
+using Unity.VisualScripting.Antlr3.Runtime;
 using UnityEngine;
+
 
 public class Player2 : MonoBehaviour
 {
@@ -8,20 +11,14 @@ public class Player2 : MonoBehaviour
     [SerializeField] private float speed;
     [SerializeField] private float horizontalInput;
     [SerializeField] private Vector2 wektorek;
+    [SerializeField] private GroundCheck groundCheck;
     
-    [SerializeField] private bool isGrounded;
+    
     [SerializeField] private float jumpForce;
     
-    // Start is called before the first frame update
     
-    void OnCollisionStay2D()
-    {
-        isGrounded = true;
-    }
-    void OnCollisionExit2D()
-    {
-        isGrounded = false;
-    }
+    
+   
 
     
     void Update()
@@ -32,10 +29,10 @@ public class Player2 : MonoBehaviour
         wektorek.Set(horizontalInput * speed, rig.velocity.y);
         rig.velocity = wektorek;
 
-        if(Input.GetKeyDown(KeyCode.Space)&& isGrounded == true)
+        if(Input.GetKeyDown(KeyCode.Space)&& groundCheck.onGround == true)
         {
             rig.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
-            isGrounded = false;
+            groundCheck.onGround = false;
         }
     }
 }
