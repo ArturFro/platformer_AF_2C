@@ -560,7 +560,7 @@ GameObject:
   m_Layer: 4
   m_Name: negative
   m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_Icon: {fileID: 1206586993520771344, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -1486,25 +1486,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1027732863}
   m_CullTransparentMesh: 1
---- !u!1 &1252587536 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2920521111971451069, guid: 37e01fbb4d8f9de449b57fef698f6188, type: 3}
-  m_PrefabInstance: {fileID: 2222225439938589977}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1252587540
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1252587536}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f2511e63c4076104f9fa1dff464a98b8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  positive: {fileID: 1271042209}
-  negative: {fileID: 447492203}
 --- !u!1 &1271042208
 GameObject:
   m_ObjectHideFlags: 0
@@ -1517,7 +1498,7 @@ GameObject:
   m_Layer: 4
   m_Name: positive
   m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_Icon: {fileID: 1206586993520771344, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -2039,7 +2020,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.5
   m_LinearDrag: 0
   m_AngularDrag: 0.05
   m_GravityScale: 1
@@ -2052,7 +2033,7 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 1
   m_SleepingMode: 1
-  m_CollisionDetection: 0
+  m_CollisionDetection: 1
   m_Constraints: 4
 --- !u!4 &1622871643
 Transform:
@@ -2595,6 +2576,38 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!1 &1740533767 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6764093095552203031, guid: d1df24237cbff2d46b5613e1d0c858fe, type: 3}
+  m_PrefabInstance: {fileID: 3905027603641404661}
+  m_PrefabAsset: {fileID: 0}
+--- !u!50 &1740533771
+Rigidbody2D:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1740533767}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1000
+  m_LinearDrag: 0
+  m_AngularDrag: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 1
+  m_Constraints: 7
 --- !u!1 &1820138459
 GameObject:
   m_ObjectHideFlags: 0
@@ -2739,7 +2752,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2920521111971451069, guid: 37e01fbb4d8f9de449b57fef698f6188, type: 3}
       propertyPath: m_Name
-      value: Vertical Move Wall
+      value: Horizontal Move Wall
       objectReference: {fileID: 0}
     - target: {fileID: 2920521111971451069, guid: 37e01fbb4d8f9de449b57fef698f6188, type: 3}
       propertyPath: m_TagString
@@ -2759,7 +2772,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7465573773280031453, guid: 37e01fbb4d8f9de449b57fef698f6188, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.7071068
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 7465573773280031453, guid: 37e01fbb4d8f9de449b57fef698f6188, type: 3}
       propertyPath: m_LocalRotation.x
@@ -2771,7 +2784,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7465573773280031453, guid: 37e01fbb4d8f9de449b57fef698f6188, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.7071068
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7465573773280031453, guid: 37e01fbb4d8f9de449b57fef698f6188, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2783,15 +2796,20 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7465573773280031453, guid: 37e01fbb4d8f9de449b57fef698f6188, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 90
+      value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8709469233721167249, guid: 37e01fbb4d8f9de449b57fef698f6188, type: 3}
+      propertyPath: negative
+      value: 
+      objectReference: {fileID: 447492203}
+    - target: {fileID: 8709469233721167249, guid: 37e01fbb4d8f9de449b57fef698f6188, type: 3}
+      propertyPath: positive
+      value: 
+      objectReference: {fileID: 1271042209}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 2920521111971451069, guid: 37e01fbb4d8f9de449b57fef698f6188, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1252587540}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 37e01fbb4d8f9de449b57fef698f6188, type: 3}
 --- !u!1001 &3905027603641404661
 PrefabInstance:
@@ -2803,11 +2821,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1264424478807344701, guid: d1df24237cbff2d46b5613e1d0c858fe, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 7.959999
+      value: 6.3
       objectReference: {fileID: 0}
     - target: {fileID: 1264424478807344701, guid: d1df24237cbff2d46b5613e1d0c858fe, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.69
+      value: 2.03
       objectReference: {fileID: 0}
     - target: {fileID: 1264424478807344701, guid: d1df24237cbff2d46b5613e1d0c858fe, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2841,9 +2859,13 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5407940261765797233, guid: d1df24237cbff2d46b5613e1d0c858fe, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 6764093095552203031, guid: d1df24237cbff2d46b5613e1d0c858fe, type: 3}
       propertyPath: m_Name
-      value: 'Horizontal Move Wall '
+      value: 'Vertical Move Wall '
       objectReference: {fileID: 0}
     - target: {fileID: 6764093095552203031, guid: d1df24237cbff2d46b5613e1d0c858fe, type: 3}
       propertyPath: m_TagString
@@ -2852,7 +2874,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6764093095552203031, guid: d1df24237cbff2d46b5613e1d0c858fe, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1740533771}
   m_SourcePrefab: {fileID: 100100000, guid: d1df24237cbff2d46b5613e1d0c858fe, type: 3}
 --- !u!1001 &4271852230188653029
 PrefabInstance:

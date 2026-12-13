@@ -11,9 +11,10 @@ GameObject:
   - component: {fileID: 7465573773280031453}
   - component: {fileID: 8536164809964108128}
   - component: {fileID: 3846961056750544921}
+  - component: {fileID: 8709469233721167249}
   m_Layer: 4
-  m_Name: Vertical Move Wall
-  m_TagString: Move Wall
+  m_Name: Horizontal Move Wall
+  m_TagString: Vertical
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -26,13 +27,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2920521111971451069}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 11.53, y: 0.79, z: 1}
   m_LocalScale: {x: 5, y: 0.3, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &8536164809964108128
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -130,3 +131,17 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 2.56, y: 2.56}
   m_EdgeRadius: 0
+--- !u!114 &8709469233721167249
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2920521111971451069}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2511e63c4076104f9fa1dff464a98b8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  positive: {fileID: 0}
+  negative: {fileID: 0}

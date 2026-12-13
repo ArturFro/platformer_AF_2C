@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7673092189230630888}
   - component: {fileID: 5407940261765797233}
   m_Layer: 4
-  m_Name: 'Horizontal Move Wall '
+  m_Name: 'Vertical Move Wall '
   m_TagString: Move Wall
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
