@@ -21,9 +21,19 @@ public class SendRay : MonoBehaviour
 
     private void Update()
     {
+        if(moveWall != null)
+        {
+            MoveHorizontal();
+            MoveVertical();
+        }
+        
         if (Input.GetMouseButton(0))
         {
             CheckWall();
+        }
+        if (Input.GetMouseButtonUp(0))
+        {
+            moveWall = null;  
         }
     }
 
@@ -39,22 +49,22 @@ public class SendRay : MonoBehaviour
 
         if (hit == null)
         {
-            Debug.Log("Nic nie trafiono!");
+            //Debug.Log("Nic nie trafiono!");
             return;
         }
 
-        Debug.Log("Trafiono: " + hit.name);
+        //Debug.Log("Trafiono: " + hit.name);
 
         if (hit.CompareTag("Horizontal"))
         {
             moveWall = hit.gameObject;
             
-            MoveHorizontal();
+            //MoveHorizontal();
         }
         else if(hit.CompareTag("Vertical"))
         {
             moveWall = hit.gameObject;
-            MoveVertical();
+            //MoveVertical();
         }
     }
 
@@ -65,7 +75,16 @@ public class SendRay : MonoBehaviour
             wektor = cam.ScreenToWorldPoint(Input.mousePosition) + Vector3.forward * 20;
             wektor.Set(moveWall.transform.position.x, wektor.y, wektor.z);
             moveWall.transform.position = wektor;
-            
+            if(moveWall.transform.position.y > moveWall.GetComponent<MouseMoveWall>().positive.position.y)
+            {
+                wektor.Set(moveWall.transform.position.x,moveWall.GetComponent<MouseMoveWall>().positive.position.y, moveWall.transform.position.z);
+                moveWall.transform.position = wektor;
+            }
+             if(moveWall.transform.position.y < moveWall.GetComponent<MouseMoveWall>().negative.position.y)
+            {
+                wektor.Set(moveWall.transform.position.x,moveWall.GetComponent<MouseMoveWall>().negative.position.y, moveWall.transform.position.z);
+                moveWall.transform.position = wektor;
+            }
         }  
     }
 

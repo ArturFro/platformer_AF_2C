@@ -8,14 +8,14 @@ public class GroundCheck : MonoBehaviour
 
     void OnTriggerStay2D(Collider2D collision)
     {
-        if(collision.CompareTag("Ground"))
+        if(collision.CompareTag("Ground") || collision.CompareTag("Horizontal") || collision.CompareTag("Vertical"))
         {
             onGround = true;
         }  
     }
     void OnTriggerExit2D(Collider2D collision)
     {
-        if(collision.CompareTag("Ground"))
+        if(collision.CompareTag("Ground") || collision.CompareTag("Horizontal") || collision.CompareTag("Vertical"))
         {
             onGround = false;
         }    

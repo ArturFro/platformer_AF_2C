@@ -15,12 +15,14 @@ public class Player2 : MonoBehaviour
     
     
     [SerializeField] private float jumpForce;
-    
-    
-    
-   
+    [SerializeField] private float maxVerticalSpeed;
+
 
     
+
+
+
+
     void Update()
     {
         horizontalInput = Input.GetAxis("Horizontal");
