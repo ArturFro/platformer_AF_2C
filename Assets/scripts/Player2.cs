@@ -37,4 +37,19 @@ public class Player2 : MonoBehaviour
             groundCheck.onGround = false;
         }
     }
+
+    // void OnTriggerStay2D(Collider2D collision)
+    // {
+    //     if(collision.CompareTag("u stand here"))
+    //     {
+    //         transform.SetParent(collision.transform.parent);
+    //     }  
+    // }
+    // void OnTriggerExit2D(Collider2D collision)
+    // {
+    //     if(collision.CompareTag("u stand here"))
+    //     {
+    //         transform.SetParent(null);
+    //     }  
+    // }
 }

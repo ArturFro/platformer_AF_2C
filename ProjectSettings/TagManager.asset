@@ -9,6 +9,8 @@ TagManager:
   - Kill Block
   - Vertical
   - Horizontal
+  - Prop
+  - u stand here
   layers:
   - Default
   - TransparentFX
