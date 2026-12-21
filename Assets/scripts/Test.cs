@@ -4,15 +4,12 @@ using UnityEngine;
 
 public class Test : MonoBehaviour
 {
-    // Start is called before the first frame update
-    void Start()
-    {
-        //Application.targetFrameRate = 10;
-    }
-
-    // Update is called once per frame
+    public Rigidbody2D rig;
+    public Vector2 wektorek;
     void Update()
     {
-        
+        rig.MovePosition(wektorek);
+
+           
     }
 }

@@ -19,13 +19,18 @@ public class SendRay : MonoBehaviour
         }
     }
 
-    private void Update()
+    private void FixedUpdate()
     {
         if(moveWall != null)
         {
             MoveHorizontal();
             MoveVertical();
         }
+    }
+
+    private void Update()
+    {
+        
         
         if (Input.GetMouseButton(0))
         {
@@ -68,43 +73,48 @@ public class SendRay : MonoBehaviour
         }
     }
 
+    private void MoveVertical()
+    {
+        print("Verticales!!!");
+        if(moveWall != null)
+        {
+            wektor = cam.ScreenToWorldPoint(Input.mousePosition) + Vector3.forward * 20;
+            wektor.Set(moveWall.transform.position.x, wektor.y, wektor.z);
+            //moveWall.transform.position = wektor;
+            //moveWall.GetComponent<Rigidbody2D>().MovePosition(wektor);
+            moveWall.GetComponent<Rigidbody2D>().position = wektor;
+            //if(moveWall.transform.position.y > moveWall.GetComponent<MouseMoveWall>().positive.position.y)
+            //{
+                //wektor.Set(moveWall.transform.position.x,moveWall.GetComponent<MouseMoveWall>().positive.position.y, moveWall.transform.position.z);
+                //moveWall.transform.position = wektor;
+           //}
+            //if(moveWall.transform.position.y < moveWall.GetComponent<MouseMoveWall>().negative.position.y)
+            //{
+                //wektor.Set(moveWall.transform.position.x,moveWall.GetComponent<MouseMoveWall>().negative.position.y, moveWall.transform.position.z);
+                //moveWall.transform.position = wektor;
+            //}
+        }  
+    }
+
     private void MoveHorizontal()
     {
         if(moveWall != null)
         {
             wektor = cam.ScreenToWorldPoint(Input.mousePosition) + Vector3.forward * 20;
-            wektor.Set(moveWall.transform.position.x, wektor.y, wektor.z);
-            moveWall.transform.position = wektor;
-            if(moveWall.transform.position.y > moveWall.GetComponent<MouseMoveWall>().positive.position.y)
-            {
-                wektor.Set(moveWall.transform.position.x,moveWall.GetComponent<MouseMoveWall>().positive.position.y, moveWall.transform.position.z);
-                moveWall.transform.position = wektor;
-            }
-             if(moveWall.transform.position.y < moveWall.GetComponent<MouseMoveWall>().negative.position.y)
-            {
-                wektor.Set(moveWall.transform.position.x,moveWall.GetComponent<MouseMoveWall>().negative.position.y, moveWall.transform.position.z);
-                moveWall.transform.position = wektor;
-            }
-        }  
-    }
-
-    private void MoveVertical()
-    {
-        if(moveWall != null)
-        {
-            wektor = cam.ScreenToWorldPoint(Input.mousePosition) + Vector3.forward * 20;
             wektor.Set(wektor.x, moveWall.transform.position.y, wektor.z);
-            moveWall.transform.position = wektor;
-            if(moveWall.transform.position.x > moveWall.GetComponent<MouseMoveWall>().positive.position.x)
-            {
-                wektor.Set(moveWall.GetComponent<MouseMoveWall>().positive.position.x, moveWall.transform.position.y, moveWall.transform.position.z);
-                moveWall.transform.position = wektor;
-            }
-             if(moveWall.transform.position.x < moveWall.GetComponent<MouseMoveWall>().negative.position.x)
-            {
-                wektor.Set(moveWall.GetComponent<MouseMoveWall>().negative.position.x, moveWall.transform.position.y, moveWall.transform.position.z);
-                moveWall.transform.position = wektor;
-            }
+           // moveWall.transform.position = wektor;
+            //moveWall.GetComponent<Rigidbody2D>().MovePosition(wektor);
+            moveWall.GetComponent<Rigidbody2D>().position = wektor;
+            //if(moveWall.transform.position.x > moveWall.GetComponent<MouseMoveWall>().positive.position.x)
+            //{
+                //wektor.Set(moveWall.GetComponent<MouseMoveWall>().positive.position.x, moveWall.transform.position.y, moveWall.transform.position.z);
+                //moveWall.transform.position = wektor;
+           // }
+            //if(moveWall.transform.position.x < moveWall.GetComponent<MouseMoveWall>().negative.position.x)
+            //{
+                //wektor.Set(moveWall.GetComponent<MouseMoveWall>().negative.position.x, moveWall.transform.position.y, moveWall.transform.position.z);
+                //moveWall.transform.position = wektor;
+            //}
         }     
     }
 }
