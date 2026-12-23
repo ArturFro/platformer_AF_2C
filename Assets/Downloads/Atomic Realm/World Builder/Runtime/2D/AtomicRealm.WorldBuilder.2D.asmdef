@@ -1,0 +1,17 @@
+{
+    "name": "AtomicRealm.WorldBuilder.2D",
+    "rootNamespace": "AtomicRealm.WorldBuilder",
+    "references": [
+        "AtomicRealm.WorldBuilder",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

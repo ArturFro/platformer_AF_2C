@@ -1,0 +1,19 @@
+{
+    "name": "AtomicRealm.WorldBuilder.2D.Tiles.Editor",
+    "rootNamespace": "AtomicRealm.WorldBuilder",
+    "references": [
+        "AtomicRealm.WorldBuilder.2D.Tiles",
+        "Unity.2D.Tilemap.Extras"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
